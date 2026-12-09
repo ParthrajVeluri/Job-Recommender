@@ -1,0 +1,126 @@
+method,resume_file,rank,job_title,job_link,retrieval_score,relevance_grade,qualification_status
+TF-IDF,resume_1.pdf,1,data scientist associate,https://www.linkedin.com/jobs/view/data-scientist-associate-at-tencent-3694279863,0.1342900489676915,1,not_met
+TF-IDF,resume_1.pdf,2,staff machine learning engineer series a,https://www.linkedin.com/jobs/view/staff-machine-learning-engineer-series-a-at-recruiting-from-scratch-3744395694,0.09903003565133071,2,not_met
+TF-IDF,resume_1.pdf,3,lead machine learning engineer,https://www.linkedin.com/jobs/view/lead-machine-learning-engineer-at-jobs-for-humanity-3804061025,0.09458297893364317,2,not_met
+TF-IDF,resume_1.pdf,4,senior machine learning engineer,https://www.linkedin.com/jobs/view/senior-machine-learning-engineer-at-jobs-for-humanity-3792356305,0.09162823311357761,2,not_met
+TF-IDF,resume_1.pdf,5,senior software engineer artificial intelligence,https://www.linkedin.com/jobs/view/senior-software-engineer-artificial-intelligence-at-recruiting-from-scratch-3744398442,0.08594356234740919,3,met
+TF-IDF,resume_2.pdf,1,senior systems engineer ps,https://www.linkedin.com/jobs/view/senior-systems-engineer-ps-at-new-charter-technologies-3725173033,0.11922427966408196,2,met
+TF-IDF,resume_2.pdf,2,oracle fusion it systems architect,https://www.linkedin.com/jobs/view/oracle-fusion-it-systems-architect-at-gwinnett-county-government-3788915457,0.10686344022688186,1,met
+TF-IDF,resume_2.pdf,3,technical support associate,https://www.linkedin.com/jobs/view/technical-support-associate-at-ovatio-technologies-3806013474,0.10492300780623404,1,met
+TF-IDF,resume_2.pdf,4,senior programmer analyst ii,https://www.linkedin.com/jobs/view/senior-programmer-analyst-ii-at-clickjobs-io-3805755442,0.10372275424116947,0,not_met
+TF-IDF,resume_2.pdf,5,senior software engineer,https://www.linkedin.com/jobs/view/senior-software-engineer-at-western-governors-university-3791541575,0.09622309607062228,0,not_met
+TF-IDF,resume_3.pdf,1,senior systems engineer ps,https://www.linkedin.com/jobs/view/senior-systems-engineer-ps-at-new-charter-technologies-3725173033,0.12806057537880478,2,met
+TF-IDF,resume_3.pdf,2,technical support associate,https://www.linkedin.com/jobs/view/technical-support-associate-at-ovatio-technologies-3806013474,0.1257241555595683,2,met
+TF-IDF,resume_3.pdf,3,junior systems engineer,https://www.linkedin.com/jobs/view/junior-systems-engineer-at-latitude-inc-3787728313,0.1154078307223921,1,met
+TF-IDF,resume_3.pdf,4,senior programmer analyst ii,https://www.linkedin.com/jobs/view/senior-programmer-analyst-ii-at-clickjobs-io-3805755442,0.10846402095813301,1,met
+TF-IDF,resume_3.pdf,5,senior microsoft systems engineer,https://www.linkedin.com/jobs/view/senior-microsoft-systems-engineer-at-resource-management-concepts-inc-3769527104,0.10492843517779686,1,not_met
+TF-IDF,resume_4.pdf,1,senior systems engineer ps,https://www.linkedin.com/jobs/view/senior-systems-engineer-ps-at-new-charter-technologies-3725173033,0.08765132356994192,1,not_met
+TF-IDF,resume_4.pdf,2,authentication services lead platform engineer active directory sso aws,https://www.linkedin.com/jobs/view/authentication-services-lead-platform-engineer-active-directory-sso-aws-at-jobs-for-humanity-3805273109,0.08100918210391157,1,not_met
+TF-IDF,resume_4.pdf,3,principal senior vehicle ai gameplay programmer,https://www.linkedin.com/jobs/view/principal-senior-vehicle-ai-gameplay-programmer-at-tencent-3658799919,0.07648847137238822,1,not_met
+TF-IDF,resume_4.pdf,4,senior programmer analyst ii,https://www.linkedin.com/jobs/view/senior-programmer-analyst-ii-at-clickjobs-io-3805755442,0.07534101291326915,1,not_met
+TF-IDF,resume_4.pdf,5,associate data scientist,https://www.linkedin.com/jobs/view/associate-data-scientist-at-tencent-3693997100,0.07322943522936927,1,not_met
+TF-IDF,resume_5.pdf,1,senior systems engineer ps,https://www.linkedin.com/jobs/view/senior-systems-engineer-ps-at-new-charter-technologies-3725173033,0.1397656761091786,2,met
+TF-IDF,resume_5.pdf,2,senior microsoft systems engineer,https://www.linkedin.com/jobs/view/senior-microsoft-systems-engineer-at-resource-management-concepts-inc-3769527104,0.13445782698946165,1,not_met
+TF-IDF,resume_5.pdf,3,sr infrastructure engineer,https://www.linkedin.com/jobs/view/sr-infrastructure-engineer-at-fluidra-north-america-3804497830,0.12951725278742862,2,met
+TF-IDF,resume_5.pdf,4,jr network administrator,https://www.linkedin.com/jobs/view/jr-network-administrator-at-spherion-3800333791,0.12512607879526955,2,met
+TF-IDF,resume_5.pdf,5,authentication services lead platform engineer active directory sso aws,https://www.linkedin.com/jobs/view/authentication-services-lead-platform-engineer-active-directory-sso-aws-at-jobs-for-humanity-3805273109,0.10721649270071967,1,not_met
+SentenceTransformer,resume_1.pdf,1,lead machine learning engineer,https://www.linkedin.com/jobs/view/lead-machine-learning-engineer-at-jobs-for-humanity-3804061025,0.49037349224090576,2,not_met
+SentenceTransformer,resume_1.pdf,2,associate data scientist,https://www.linkedin.com/jobs/view/associate-data-scientist-at-tencent-3693997100,0.4807182550430298,2,not_met
+SentenceTransformer,resume_1.pdf,3,staff machine learning engineer series a,https://www.linkedin.com/jobs/view/staff-machine-learning-engineer-series-a-at-recruiting-from-scratch-3744395694,0.4732848107814789,2,not_met
+SentenceTransformer,resume_1.pdf,4,senior software engineer artificial intelligence,https://www.linkedin.com/jobs/view/senior-software-engineer-artificial-intelligence-at-recruiting-from-scratch-3744398442,0.4645193815231323,3,met
+SentenceTransformer,resume_1.pdf,5,senior staff ios engineer,https://www.linkedin.com/jobs/view/senior-staff-ios-engineer-at-recruiting-from-scratch-3773087722,0.4551074206829071,0,not_met
+SentenceTransformer,resume_2.pdf,1,senior systems engineer ps,https://www.linkedin.com/jobs/view/senior-systems-engineer-ps-at-new-charter-technologies-3725173033,0.5304738283157349,2,met
+SentenceTransformer,resume_2.pdf,2,senior 3rd line infrastructure engineer,https://uk.linkedin.com/jobs/view/senior-3rd-line-infrastructure-engineer-at-venom-it-3803892590,0.5187435746192932,1,met
+SentenceTransformer,resume_2.pdf,3,jr systems administrator,https://www.linkedin.com/jobs/view/jr-systems-administrator-at-charles-it-3797857962,0.509511411190033,1,met
+SentenceTransformer,resume_2.pdf,4,manager cybersecurity operations,https://www.linkedin.com/jobs/view/manager-cybersecurity-operations-1025201-at-the-judge-group-3801586936,0.5051107406616211,1,not_met
+SentenceTransformer,resume_2.pdf,5,it security manager,https://ca.linkedin.com/jobs/view/it-security-manager-at-plenary-americas-3798367524,0.48320484161376953,2,not_met
+SentenceTransformer,resume_3.pdf,1,senior 3rd line infrastructure engineer,https://uk.linkedin.com/jobs/view/senior-3rd-line-infrastructure-engineer-at-venom-it-3803892590,0.5949747562408447,2,met
+SentenceTransformer,resume_3.pdf,2,manager cybersecurity operations,https://www.linkedin.com/jobs/view/manager-cybersecurity-operations-1025201-at-the-judge-group-3801586936,0.5823190212249756,2,met
+SentenceTransformer,resume_3.pdf,3,jr systems administrator,https://www.linkedin.com/jobs/view/jr-systems-administrator-at-charles-it-3797857962,0.5774341821670532,1,met
+SentenceTransformer,resume_3.pdf,4,it security manager,https://ca.linkedin.com/jobs/view/it-security-manager-at-plenary-americas-3798367524,0.5543441772460938,2,not_met
+SentenceTransformer,resume_3.pdf,5,senior systems engineer ps,https://www.linkedin.com/jobs/view/senior-systems-engineer-ps-at-new-charter-technologies-3725173033,0.5398913621902466,2,met
+SentenceTransformer,resume_4.pdf,1,senior 3rd line infrastructure engineer,https://uk.linkedin.com/jobs/view/senior-3rd-line-infrastructure-engineer-at-venom-it-3803892590,0.5255818963050842,1,not_met
+SentenceTransformer,resume_4.pdf,2,technical support associate,https://www.linkedin.com/jobs/view/technical-support-associate-at-ovatio-technologies-3806013474,0.5182580947875977,2,met
+SentenceTransformer,resume_4.pdf,3,jr systems administrator,https://www.linkedin.com/jobs/view/jr-systems-administrator-at-charles-it-3797857962,0.5133838653564453,2,met
+SentenceTransformer,resume_4.pdf,4,senior systems engineer ps,https://www.linkedin.com/jobs/view/senior-systems-engineer-ps-at-new-charter-technologies-3725173033,0.505489706993103,1,not_met
+SentenceTransformer,resume_4.pdf,5,oracle fusion it systems architect,https://www.linkedin.com/jobs/view/oracle-fusion-it-systems-architect-at-gwinnett-county-government-3788915457,0.48031508922576904,1,not_met
+SentenceTransformer,resume_5.pdf,1,senior 3rd line infrastructure engineer,https://uk.linkedin.com/jobs/view/senior-3rd-line-infrastructure-engineer-at-venom-it-3803892590,0.6386043429374695,2,met
+SentenceTransformer,resume_5.pdf,2,sr infrastructure engineer,https://www.linkedin.com/jobs/view/sr-infrastructure-engineer-at-fluidra-north-america-3804497830,0.6138590574264526,2,met
+SentenceTransformer,resume_5.pdf,3,manager cybersecurity operations,https://www.linkedin.com/jobs/view/manager-cybersecurity-operations-1025201-at-the-judge-group-3801586936,0.5888485312461853,1,not_met
+SentenceTransformer,resume_5.pdf,4,jr systems administrator,https://www.linkedin.com/jobs/view/jr-systems-administrator-at-charles-it-3797857962,0.5668388605117798,2,met
+SentenceTransformer,resume_5.pdf,5,splunk engineer senior,https://www.linkedin.com/jobs/view/splunk-engineer-senior-at-alta-it-services-llc-3799255056,0.5663206577301025,1,not_met
+CrossEncoder,resume_1.pdf,1,sr lead software engineer back end,https://www.linkedin.com/jobs/view/sr-lead-software-engineer-back-end-at-jobs-for-humanity-3804324591,0.2366943359375,1,not_met
+CrossEncoder,resume_1.pdf,2,lead data engineer finops,https://www.linkedin.com/jobs/view/lead-data-engineer-finops-at-jobs-for-humanity-3804057350,0.2242431640625,1,not_met
+CrossEncoder,resume_1.pdf,3,senior software engineer full stack back end,https://www.linkedin.com/jobs/view/senior-software-engineer-full-stack-back-end-at-jobs-for-humanity-3804058121,0.14453125,2,not_met
+CrossEncoder,resume_1.pdf,4,senior software engineer backend golang,https://www.linkedin.com/jobs/view/senior-software-engineer-backend-golang-at-jobs-for-humanity-3804055833,0.118408203125,1,not_met
+CrossEncoder,resume_1.pdf,5,senior software engineer full stack java python,https://www.linkedin.com/jobs/view/senior-software-engineer-full-stack-java-python-at-jobs-for-humanity-3804326187,0.1171875,2,not_met
+CrossEncoder,resume_2.pdf,1,sr software engineer,https://www.linkedin.com/jobs/view/sr-software-engineer-at-tech-mahindra-3801114002,0.91845703125,0,not_met
+CrossEncoder,resume_2.pdf,2,data scientist associate,https://www.linkedin.com/jobs/view/data-scientist-associate-at-tencent-3694279863,0.7177734375,0,not_met
+CrossEncoder,resume_2.pdf,3,senior application developer,https://www.linkedin.com/jobs/view/senior-application-developer-at-dice-3805521410,0.7109375,0,not_met
+CrossEncoder,resume_2.pdf,4,jr systems administrator,https://www.linkedin.com/jobs/view/jr-systems-administrator-at-charles-it-3797857962,0.6708984375,1,met
+CrossEncoder,resume_2.pdf,5,senior microsoft systems engineer,https://www.linkedin.com/jobs/view/senior-microsoft-systems-engineer-at-resource-management-concepts-inc-3769527104,0.64697265625,1,not_met
+CrossEncoder,resume_3.pdf,1,sr software engineer,https://www.linkedin.com/jobs/view/sr-software-engineer-at-tech-mahindra-3801114002,0.5322265625,0,not_met
+CrossEncoder,resume_3.pdf,2,it security manager,https://ca.linkedin.com/jobs/view/it-security-manager-at-plenary-americas-3798367524,0.52294921875,2,not_met
+CrossEncoder,resume_3.pdf,3,senior software engineer technology consulting,https://www.linkedin.com/jobs/view/senior-software-engineer-technology-consulting-at-recruiting-from-scratch-3744392188,0.51220703125,1,not_met
+CrossEncoder,resume_3.pdf,4,sr software engineer real time apps,https://www.linkedin.com/jobs/view/sr-software-engineer-real-time-apps-at-siemens-healthineers-3718628331,0.435302734375,0,not_met
+CrossEncoder,resume_3.pdf,5,jr systems administrator,https://www.linkedin.com/jobs/view/jr-systems-administrator-at-charles-it-3797857962,0.370849609375,1,met
+CrossEncoder,resume_4.pdf,1,senior staff ios engineer,https://www.linkedin.com/jobs/view/senior-staff-ios-engineer-at-recruiting-from-scratch-3773087722,0.7900390625,1,not_met
+CrossEncoder,resume_4.pdf,2,lead software developer,https://www.linkedin.com/jobs/view/lead-software-developer-at-amyx-inc-3582337136,0.75146484375,1,not_met
+CrossEncoder,resume_4.pdf,3,senior software engineer technology consulting,https://www.linkedin.com/jobs/view/senior-software-engineer-technology-consulting-at-recruiting-from-scratch-3744392188,0.7431640625,1,not_met
+CrossEncoder,resume_4.pdf,4,sr software engineer,https://www.linkedin.com/jobs/view/sr-software-engineer-at-tech-mahindra-3801114002,0.6025390625,0,not_met
+CrossEncoder,resume_4.pdf,5,senior microsoft systems engineer,https://www.linkedin.com/jobs/view/senior-microsoft-systems-engineer-at-resource-management-concepts-inc-3769527104,0.59228515625,1,not_met
+CrossEncoder,resume_5.pdf,1,sr software engineer,https://www.linkedin.com/jobs/view/sr-software-engineer-at-tech-mahindra-3801114002,0.896484375,0,not_met
+CrossEncoder,resume_5.pdf,2,senior application developer,https://www.linkedin.com/jobs/view/senior-application-developer-at-dice-3805521410,0.8525390625,0,not_met
+CrossEncoder,resume_5.pdf,3,principal senior vehicle ai gameplay programmer,https://www.linkedin.com/jobs/view/principal-senior-vehicle-ai-gameplay-programmer-at-tencent-3658799919,0.83056640625,0,not_met
+CrossEncoder,resume_5.pdf,4,jr network administrator,https://www.linkedin.com/jobs/view/jr-network-administrator-at-spherion-3800333791,0.8291015625,2,met
+CrossEncoder,resume_5.pdf,5,senior systems engineer ps,https://www.linkedin.com/jobs/view/senior-systems-engineer-ps-at-new-charter-technologies-3725173033,0.8203125,2,met
+SentenceTransformer + llama3.1:8b rerank,resume_1.pdf,1,senior software engineer back end,https://www.linkedin.com/jobs/view/senior-software-engineer-back-end-at-jobs-for-humanity-3804648327,0.4021584689617157,2,not_met
+SentenceTransformer + llama3.1:8b rerank,resume_1.pdf,2,senior android engineer dating application,https://www.linkedin.com/jobs/view/senior-android-engineer-dating-application-at-recruiting-from-scratch-3752897090,0.4106716513633728,0,not_met
+SentenceTransformer + llama3.1:8b rerank,resume_1.pdf,3,lead software engineer back end,https://www.linkedin.com/jobs/view/lead-software-engineer-back-end-at-jobs-for-humanity-3804056360,0.4159379005432129,2,not_met
+SentenceTransformer + llama3.1:8b rerank,resume_1.pdf,4,lead machine learning engineer,https://www.linkedin.com/jobs/view/lead-machine-learning-engineer-at-jobs-for-humanity-3804061025,0.49037349224090576,2,not_met
+SentenceTransformer + llama3.1:8b rerank,resume_1.pdf,5,associate data scientist,https://www.linkedin.com/jobs/view/associate-data-scientist-at-tencent-3693997100,0.4807182550430298,2,not_met
+SentenceTransformer + llama3.1:8b rerank,resume_2.pdf,1,network engineer 1 3 skillbridge intern,https://www.linkedin.com/jobs/view/network-engineer-1-3-skillbridge-intern-8372-at-mission-technologies-a-division-of-hii-3647837416,0.4011038541793823,0,not_met
+SentenceTransformer + llama3.1:8b rerank,resume_2.pdf,2,splunk engineer senior,https://www.linkedin.com/jobs/view/splunk-engineer-senior-at-alta-it-services-llc-3799255056,0.4008767604827881,0,not_met
+SentenceTransformer + llama3.1:8b rerank,resume_2.pdf,3,manager cybersecurity operations,https://www.linkedin.com/jobs/view/manager-cybersecurity-operations-1025201-at-the-judge-group-3801586936,0.5051107406616211,1,not_met
+SentenceTransformer + llama3.1:8b rerank,resume_2.pdf,4,senior systems engineer ps,https://www.linkedin.com/jobs/view/senior-systems-engineer-ps-at-new-charter-technologies-3725173033,0.5304738283157349,2,met
+SentenceTransformer + llama3.1:8b rerank,resume_2.pdf,5,senior 3rd line infrastructure engineer,https://uk.linkedin.com/jobs/view/senior-3rd-line-infrastructure-engineer-at-venom-it-3803892590,0.5187435746192932,1,met
+SentenceTransformer + llama3.1:8b rerank,resume_3.pdf,1,301a jr linux systems administrator,https://www.linkedin.com/jobs/view/301a-jr-linux-systems-administrator-at-merit321-launching-careers-3753034210,0.45552751421928406,1,not_met
+SentenceTransformer + llama3.1:8b rerank,resume_3.pdf,2,jr systems administrator,https://www.linkedin.com/jobs/view/jr-systems-administrator-at-charles-it-3797857962,0.5774341821670532,1,met
+SentenceTransformer + llama3.1:8b rerank,resume_3.pdf,3,jr network administrator,https://www.linkedin.com/jobs/view/jr-network-administrator-at-spherion-3800333791,0.5031573176383972,1,met
+SentenceTransformer + llama3.1:8b rerank,resume_3.pdf,4,technical support associate,https://www.linkedin.com/jobs/view/technical-support-associate-at-ovatio-technologies-3806013474,0.5244343876838684,2,met
+SentenceTransformer + llama3.1:8b rerank,resume_3.pdf,5,junior systems engineer,https://www.linkedin.com/jobs/view/junior-systems-engineer-at-latitude-inc-3787728313,0.4762180745601654,1,met
+SentenceTransformer + llama3.1:8b rerank,resume_4.pdf,1,junior data engineer,https://www.linkedin.com/jobs/view/junior-data-engineer-at-anser-3693336033,0.4441100060939789,1,not_met
+SentenceTransformer + llama3.1:8b rerank,resume_4.pdf,2,associate software developer,https://www.linkedin.com/jobs/view/associate-software-developer-at-modoc-tribal-enterprises-authority-3787911277,0.4369235634803772,1,not_met
+SentenceTransformer + llama3.1:8b rerank,resume_4.pdf,3,senior software engineer technology consulting,https://www.linkedin.com/jobs/view/senior-software-engineer-technology-consulting-at-recruiting-from-scratch-3744392188,0.436544805765152,1,not_met
+SentenceTransformer + llama3.1:8b rerank,resume_4.pdf,4,senior 3rd line infrastructure engineer,https://uk.linkedin.com/jobs/view/senior-3rd-line-infrastructure-engineer-at-venom-it-3803892590,0.5255818963050842,1,not_met
+SentenceTransformer + llama3.1:8b rerank,resume_4.pdf,5,senior systems engineer ps,https://www.linkedin.com/jobs/view/senior-systems-engineer-ps-at-new-charter-technologies-3725173033,0.505489706993103,1,not_met
+SentenceTransformer + llama3.1:8b rerank,resume_5.pdf,1,301a jr linux systems administrator,https://www.linkedin.com/jobs/view/301a-jr-linux-systems-administrator-at-merit321-launching-careers-3753034210,0.4867579936981201,1,not_met
+SentenceTransformer + llama3.1:8b rerank,resume_5.pdf,2,jr systems administrator,https://www.linkedin.com/jobs/view/jr-systems-administrator-at-charles-it-3797857962,0.5668388605117798,2,met
+SentenceTransformer + llama3.1:8b rerank,resume_5.pdf,3,associate site reliability engineer,https://uk.linkedin.com/jobs/view/associate-site-reliability-engineer-at-nominet-3798351013,0.5072933435440063,1,met
+SentenceTransformer + llama3.1:8b rerank,resume_5.pdf,4,junior site reliability engineer,https://uk.linkedin.com/jobs/view/junior-site-reliability-engineer-at-clickjobs-io-3804609000,0.4920324385166168,1,met
+SentenceTransformer + llama3.1:8b rerank,resume_5.pdf,5,sr infrastructure engineer,https://www.linkedin.com/jobs/view/sr-infrastructure-engineer-at-fluidra-north-america-3804497830,0.6138590574264526,2,met
+TF-IDF + llama3.1:8b rerank,resume_1.pdf,1,associate data scientist,https://www.linkedin.com/jobs/view/associate-data-scientist-at-tencent-3693997100,0.08029629044263581,2,not_met
+TF-IDF + llama3.1:8b rerank,resume_1.pdf,2,summer 2024 software security engineer co op intern,https://www.linkedin.com/jobs/view/summer-2024-software-security-engineer-co-op-intern-at-amd-3793514538,0.07763578638753635,2,met
+TF-IDF + llama3.1:8b rerank,resume_1.pdf,3,senior data scientist growth,https://au.linkedin.com/jobs/view/senior-data-scientist-growth-at-atlassian-3791187231,0.06368601885326337,2,not_met
+TF-IDF + llama3.1:8b rerank,resume_1.pdf,4,lead data engineer finops,https://www.linkedin.com/jobs/view/lead-data-engineer-finops-at-jobs-for-humanity-3804057350,0.06362895370288128,1,not_met
+TF-IDF + llama3.1:8b rerank,resume_1.pdf,5,sr data scientist,https://www.linkedin.com/jobs/view/sr-data-scientist-at-cox-automotive-inc-3801614963,0.07516846939551568,2,not_met
+TF-IDF + llama3.1:8b rerank,resume_2.pdf,1,jr network administrator,https://www.linkedin.com/jobs/view/jr-network-administrator-at-spherion-3800333791,0.06959639313386323,1,met
+TF-IDF + llama3.1:8b rerank,resume_2.pdf,2,senior data engineer,https://www.linkedin.com/jobs/view/senior-data-engineer-at-jlg-industries-3797038431,0.06926184812025662,0,not_met
+TF-IDF + llama3.1:8b rerank,resume_2.pdf,3,lead web developer it application development senior,https://www.linkedin.com/jobs/view/lead-web-developer-it-application-development-senior-at-washington-state-department-of-retirement-systems-3801624654,0.09005243132983248,1,not_met
+TF-IDF + llama3.1:8b rerank,resume_2.pdf,4,senior microsoft systems engineer,https://www.linkedin.com/jobs/view/senior-microsoft-systems-engineer-at-resource-management-concepts-inc-3769527104,0.08301684395254132,1,not_met
+TF-IDF + llama3.1:8b rerank,resume_2.pdf,5,security manager iii,https://www.linkedin.com/jobs/view/security-manager-iii-at-allen-institute-3772667897,0.08225491345621126,0,not_met
+TF-IDF + llama3.1:8b rerank,resume_3.pdf,1,staff machine learning engineer series a,https://www.linkedin.com/jobs/view/staff-machine-learning-engineer-series-a-at-recruiting-from-scratch-3744395694,0.07305807791213478,0,not_met
+TF-IDF + llama3.1:8b rerank,resume_3.pdf,2,manager cybersecurity operations,https://www.linkedin.com/jobs/view/manager-cybersecurity-operations-1025201-at-the-judge-group-3801586936,0.0994317329973447,2,met
+TF-IDF + llama3.1:8b rerank,resume_3.pdf,3,cybersecurity information system security manager issm with security clearance,https://www.linkedin.com/jobs/view/cybersecurity-information-system-security-manager-issm-with-security-clearance-at-clearancejobs-3805759286,0.07857573298781921,1,not_met
+TF-IDF + llama3.1:8b rerank,resume_3.pdf,4,senior systems engineer ps,https://www.linkedin.com/jobs/view/senior-systems-engineer-ps-at-new-charter-technologies-3725173033,0.12806057537880478,2,met
+TF-IDF + llama3.1:8b rerank,resume_3.pdf,5,technical support associate,https://www.linkedin.com/jobs/view/technical-support-associate-at-ovatio-technologies-3806013474,0.1257241555595683,2,met
+TF-IDF + llama3.1:8b rerank,resume_4.pdf,1,senior software engineer full stack java python,https://www.linkedin.com/jobs/view/senior-software-engineer-full-stack-java-python-at-jobs-for-humanity-3804326187,0.06411796801218629,1,not_met
+TF-IDF + llama3.1:8b rerank,resume_4.pdf,2,authentication services lead platform engineer active directory sso aws,https://www.linkedin.com/jobs/view/authentication-services-lead-platform-engineer-active-directory-sso-aws-at-jobs-for-humanity-3805273109,0.08100918210391157,1,not_met
+TF-IDF + llama3.1:8b rerank,resume_4.pdf,3,principal senior vehicle ai gameplay programmer,https://www.linkedin.com/jobs/view/principal-senior-vehicle-ai-gameplay-programmer-at-tencent-3658799919,0.07648847137238822,1,not_met
+TF-IDF + llama3.1:8b rerank,resume_4.pdf,4,senior systems engineer ps,https://www.linkedin.com/jobs/view/senior-systems-engineer-ps-at-new-charter-technologies-3725173033,0.08765132356994192,1,not_met
+TF-IDF + llama3.1:8b rerank,resume_4.pdf,5,associate data scientist,https://www.linkedin.com/jobs/view/associate-data-scientist-at-tencent-3693997100,0.07322943522936927,1,not_met
+TF-IDF + llama3.1:8b rerank,resume_5.pdf,1,jr network administrator,https://www.linkedin.com/jobs/view/jr-network-administrator-at-spherion-3800333791,0.12512607879526955,2,met
+TF-IDF + llama3.1:8b rerank,resume_5.pdf,2,sr infrastructure engineer,https://www.linkedin.com/jobs/view/sr-infrastructure-engineer-at-fluidra-north-america-3804497830,0.12951725278742862,2,met
+TF-IDF + llama3.1:8b rerank,resume_5.pdf,3,authentication services lead platform engineer active directory sso aws,https://www.linkedin.com/jobs/view/authentication-services-lead-platform-engineer-active-directory-sso-aws-at-jobs-for-humanity-3805273109,0.10721649270071967,1,not_met
+TF-IDF + llama3.1:8b rerank,resume_5.pdf,4,jr systems administrator,https://www.linkedin.com/jobs/view/jr-systems-administrator-at-charles-it-3797857962,0.08099763402827048,2,met
+TF-IDF + llama3.1:8b rerank,resume_5.pdf,5,oracle fusion it systems architect,https://www.linkedin.com/jobs/view/oracle-fusion-it-systems-architect-at-gwinnett-county-government-3788915457,0.07706544886225003,1,met
